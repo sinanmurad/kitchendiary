@@ -1,5 +1,1000 @@
+:root {
+    --green: #176b4d;
+    --green2: #0f513b;
+    --ink: #17231e;
+    --muted: #52635b;
+    --line: #dce7e0;
+    --wash: #f3f8f5;
+    --gold: #e8b85c;
+    --white: #fff;
+    --shadow: 0 18px 48px rgba(18, 64, 45, .09);
+}
 
-:root{--green:#176b4d;--green2:#0f513b;--ink:#17231e;--muted:#52635b;--line:#dce7e0;--wash:#f3f8f5;--gold:#e8b85c;--white:#fff;--shadow:0 18px 48px rgba(18,64,45,.09)}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;color:var(--ink);line-height:1.65;background:#fff}a{color:var(--green);text-underline-offset:3px}a:hover{color:var(--green2)}.wrap{width:min(1120px,calc(100% - 40px));margin:auto}.topbar{border-bottom:1px solid var(--line);background:#fff}.nav{min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--ink);font-weight:800;font-size:1.12rem;letter-spacing:-.03em}.brand img{width:42px;height:42px}.navlinks{display:flex;align-items:center;gap:22px;flex-wrap:wrap}.navlinks a{font-size:.94rem;text-decoration:none;color:#31463b;font-weight:600}.lang{border:1px solid var(--line);border-radius:9px;padding:8px 10px;background:white;color:var(--ink);font:inherit}.hero{background:linear-gradient(135deg,#f3f8f5 0%,#fff 65%);padding:82px 0 70px;overflow:hidden}.hero-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:54px;align-items:center}.eyebrow{display:inline-flex;align-items:center;gap:8px;color:var(--green);font-weight:800;text-transform:uppercase;letter-spacing:.09em;font-size:.76rem}.eyebrow:before{content:"";width:24px;height:2px;background:var(--gold)}h1{font-size:clamp(2.45rem,5vw,4.4rem);line-height:1.06;letter-spacing:-.055em;margin:18px 0 22px;max-width:760px}h1 span{color:var(--green)}.lead{font-size:1.2rem;color:#405349;max-width:690px;margin:0 0 28px}.actions{display:flex;gap:12px;flex-wrap:wrap}.btn{display:inline-flex;align-items:center;justify-content:center;padding:13px 20px;border-radius:10px;font-weight:750;text-decoration:none;border:1px solid var(--green);transition:.15s}.btn.primary{background:var(--green);color:#fff}.btn.primary:hover{background:var(--green2);color:#fff}.btn.secondary{background:#fff;color:var(--green)}.micro{font-size:.88rem;color:var(--muted);margin-top:15px}.mock{background:#fff;border:1px solid var(--line);border-radius:24px;padding:24px;box-shadow:var(--shadow);transform:rotate(1deg)}.mock-head{display:flex;justify-content:space-between;align-items:center;padding-bottom:18px;border-bottom:1px solid var(--line);font-weight:800}.status{color:var(--green);font-size:.78rem;background:#e8f5ed;padding:5px 9px;border-radius:99px}.metric{display:grid;grid-template-columns:1fr auto;gap:12px;padding:15px 0;border-bottom:1px solid #edf2ee}.metric:last-child{border:0}.metric small{display:block;color:var(--muted)}.ok{font-weight:800;color:var(--green)}.section{padding:76px 0}.section.soft{background:var(--wash)}.section h2{font-size:clamp(1.8rem,3vw,2.65rem);letter-spacing:-.04em;line-height:1.15;margin:0 0 14px}.intro{max-width:760px;color:var(--muted);font-size:1.08rem;margin:0 0 34px}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{border:1px solid var(--line);border-radius:16px;padding:23px;background:#fff}.icon{width:42px;height:42px;border-radius:12px;background:#e8f5ed;color:var(--green);display:grid;place-items:center;font-size:1.25rem;font-weight:900;margin-bottom:15px}.card h3{margin:0 0 8px;font-size:1.08rem}.card p{margin:0;color:var(--muted);font-size:.96rem}.split{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:start}.checklist{list-style:none;padding:0;margin:20px 0}.checklist li{padding:9px 0 9px 30px;position:relative;color:#405349}.checklist li:before{content:"✓";position:absolute;left:0;color:var(--green);font-weight:900}.country{border-left:3px solid var(--gold);padding:3px 0 3px 18px;margin:20px 0}.country h3{margin:0 0 5px}.country p{margin:0;color:var(--muted)}.pricebox{max-width:760px;margin:auto;border:1px solid var(--line);border-radius:20px;background:#fff;padding:32px;box-shadow:var(--shadow);display:grid;grid-template-columns:1fr auto;gap:24px;align-items:center}.price{font-size:1.8rem;font-weight:850;letter-spacing:-.04em}.price small{display:block;font-size:.9rem;color:var(--muted);font-weight:500;letter-spacing:0}.faq{max-width:850px}.faq details{border-bottom:1px solid var(--line);padding:18px 0}.faq summary{font-weight:750;cursor:pointer}.faq details p{color:var(--muted);margin:12px 0 0}.closing{background:#123f2e;color:white;padding:62px 0}.closing h2{font-size:clamp(1.9rem,3vw,2.8rem);line-height:1.15;margin:0 0 12px}.closing p{color:#d6e8de;max-width:680px}.closing .btn.secondary{border-color:#fff}.footer{padding:30px 0;border-top:1px solid var(--line);font-size:.9rem;color:var(--muted)}.foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}.footlinks{display:flex;gap:18px;flex-wrap:wrap}.footlinks a{color:var(--muted)}.notice{font-size:.86rem;color:var(--muted);max-width:850px;margin-top:24px}.badge{display:inline-block;background:#edf5f0;color:var(--green);padding:5px 9px;border-radius:7px;font-size:.8rem;font-weight:750}
-@media(max-width:820px){.hero-grid,.split{grid-template-columns:1fr}.hero{padding:58px 0}.mock{max-width:540px}.cards{grid-template-columns:repeat(2,1fr)}.pricebox{grid-template-columns:1fr}.nav{padding:14px 0;align-items:flex-start}.navlinks{gap:12px}.navlinks a{font-size:.88rem}}
-@media(max-width:560px){.wrap{width:min(100% - 30px,1120px)}.nav{display:block}.navlinks{margin-top:12px}.cards{grid-template-columns:1fr}.section{padding:56px 0}.hero{padding:48px 0}.lead{font-size:1.06rem}.pricebox{padding:24px}}
+/* =========================================
+   RESET VE TEMEL YAPI
+========================================= */
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    -webkit-text-size-adjust: 100%;
+    text-size-adjust: 100%;
+}
+
+body {
+    margin: 0;
+    font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+    color: var(--ink);
+    line-height: 1.65;
+    background: #fff;
+    -webkit-font-smoothing: antialiased;
+    overflow-wrap: break-word;
+}
+
+img,
+svg,
+video {
+    max-width: 100%;
+    height: auto;
+}
+
+a {
+    color: var(--green);
+    text-underline-offset: 3px;
+}
+
+a:hover {
+    color: var(--green2);
+}
+
+button,
+input,
+select,
+textarea {
+    font: inherit;
+}
+
+button,
+a,
+select {
+    -webkit-tap-highlight-color: transparent;
+}
+
+:focus-visible {
+    outline: 3px solid var(--gold);
+    outline-offset: 4px;
+}
+
+/* =========================================
+   GENEL KONTEYNER
+========================================= */
+
+.wrap {
+    width: min(1120px, calc(100% - 40px));
+    margin: auto;
+    min-width: 0;
+}
+
+/* =========================================
+   ÜST MENÜ
+========================================= */
+
+.topbar {
+    border-bottom: 1px solid var(--line);
+    background: #fff;
+    position: relative;
+    z-index: 10;
+}
+
+.nav {
+    min-height: 76px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    text-decoration: none;
+    color: var(--ink);
+    font-weight: 800;
+    font-size: 1.12rem;
+    letter-spacing: -.03em;
+    flex-shrink: 0;
+}
+
+.brand img {
+    width: 42px;
+    height: 42px;
+    object-fit: contain;
+}
+
+.navlinks {
+    display: flex;
+    align-items: center;
+    gap: 22px;
+    flex-wrap: wrap;
+    min-width: 0;
+}
+
+.navlinks a {
+    min-height: 44px;
+    display: inline-flex;
+    align-items: center;
+    font-size: .94rem;
+    text-decoration: none;
+    color: #31463b;
+    font-weight: 600;
+}
+
+.lang {
+    min-height: 44px;
+    border: 1px solid var(--line);
+    border-radius: 9px;
+    padding: 8px 10px;
+    background: white;
+    color: var(--ink);
+    font: inherit;
+    max-width: 100%;
+}
+
+/* =========================================
+   HERO ALANI
+========================================= */
+
+.hero {
+    background: linear-gradient(135deg, #f3f8f5 0%, #fff 65%);
+    padding: 82px 0 70px;
+    overflow: hidden;
+}
+
+.hero-grid {
+    display: grid;
+    grid-template-columns: 1.2fr .8fr;
+    gap: 54px;
+    align-items: center;
+    min-width: 0;
+}
+
+.eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    color: var(--green);
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: .09em;
+    font-size: .76rem;
+}
+
+.eyebrow:before {
+    content: "";
+    width: 24px;
+    height: 2px;
+    background: var(--gold);
+}
+
+h1 {
+    font-size: clamp(2.45rem, 5vw, 4.4rem);
+    line-height: 1.06;
+    letter-spacing: -.055em;
+    margin: 18px 0 22px;
+    max-width: 760px;
+}
+
+h1 span {
+    color: var(--green);
+}
+
+.lead {
+    font-size: 1.2rem;
+    color: #405349;
+    max-width: 690px;
+    margin: 0 0 28px;
+}
+
+.actions {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 48px;
+    padding: 13px 20px;
+    border-radius: 10px;
+    font-weight: 750;
+    text-decoration: none;
+    border: 1px solid var(--green);
+    transition: background .15s ease, color .15s ease, border-color .15s ease;
+    text-align: center;
+}
+
+.btn.primary {
+    background: var(--green);
+    color: #fff;
+}
+
+.btn.primary:hover {
+    background: var(--green2);
+    color: #fff;
+}
+
+.btn.secondary {
+    background: #fff;
+    color: var(--green);
+}
+
+.micro {
+    font-size: .88rem;
+    color: var(--muted);
+    margin-top: 15px;
+}
+
+/* =========================================
+   UYGULAMA ÖNİZLEME KARTI
+========================================= */
+
+.mock {
+    background: #fff;
+    border: 1px solid var(--line);
+    border-radius: 24px;
+    padding: 24px;
+    box-shadow: var(--shadow);
+    transform: rotate(1deg);
+    min-width: 0;
+    width: 100%;
+}
+
+.mock-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    padding-bottom: 18px;
+    border-bottom: 1px solid var(--line);
+    font-weight: 800;
+}
+
+.status {
+    color: var(--green);
+    font-size: .78rem;
+    background: #e8f5ed;
+    padding: 5px 9px;
+    border-radius: 99px;
+    white-space: nowrap;
+}
+
+.metric {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    gap: 12px;
+    padding: 15px 0;
+    border-bottom: 1px solid #edf2ee;
+}
+
+.metric:last-child {
+    border: 0;
+}
+
+.metric small {
+    display: block;
+    color: var(--muted);
+}
+
+.ok {
+    font-weight: 800;
+    color: var(--green);
+}
+
+/* =========================================
+   GENEL BÖLÜMLER
+========================================= */
+
+.section {
+    padding: 76px 0;
+}
+
+.section.soft {
+    background: var(--wash);
+}
+
+.section h2 {
+    font-size: clamp(1.8rem, 3vw, 2.65rem);
+    letter-spacing: -.04em;
+    line-height: 1.15;
+    margin: 0 0 14px;
+}
+
+.intro {
+    max-width: 760px;
+    color: var(--muted);
+    font-size: 1.08rem;
+    margin: 0 0 34px;
+}
+
+/* =========================================
+   ÖZELLİK KARTLARI
+========================================= */
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 18px;
+}
+
+.card {
+    border: 1px solid var(--line);
+    border-radius: 16px;
+    padding: 23px;
+    background: #fff;
+    min-width: 0;
+}
+
+.icon {
+    width: 42px;
+    height: 42px;
+    border-radius: 12px;
+    background: #e8f5ed;
+    color: var(--green);
+    display: grid;
+    place-items: center;
+    font-size: 1.25rem;
+    font-weight: 900;
+    margin-bottom: 15px;
+}
+
+.card h3 {
+    margin: 0 0 8px;
+    font-size: 1.08rem;
+}
+
+.card p {
+    margin: 0;
+    color: var(--muted);
+    font-size: .96rem;
+}
+
+/* =========================================
+   İKİ SÜTUNLU ALANLAR
+========================================= */
+
+.split {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: 48px;
+    align-items: start;
+    min-width: 0;
+}
+
+.checklist {
+    list-style: none;
+    padding: 0;
+    margin: 20px 0;
+}
+
+.checklist li {
+    padding: 9px 0 9px 30px;
+    position: relative;
+    color: #405349;
+}
+
+.checklist li:before {
+    content: "✓";
+    position: absolute;
+    left: 0;
+    color: var(--green);
+    font-weight: 900;
+}
+
+/* =========================================
+   ÜLKE AYARLARI
+========================================= */
+
+.country {
+    border-left: 3px solid var(--gold);
+    padding: 3px 0 3px 18px;
+    margin: 20px 0;
+}
+
+.country h3 {
+    margin: 0 0 5px;
+}
+
+.country p {
+    margin: 0;
+    color: var(--muted);
+}
+
+/* =========================================
+   FİYATLANDIRMA
+========================================= */
+
+.pricebox {
+    max-width: 760px;
+    margin: auto;
+    border: 1px solid var(--line);
+    border-radius: 20px;
+    background: #fff;
+    padding: 32px;
+    box-shadow: var(--shadow);
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    gap: 24px;
+    align-items: center;
+    min-width: 0;
+}
+
+.price {
+    font-size: 1.8rem;
+    font-weight: 850;
+    letter-spacing: -.04em;
+}
+
+.price small {
+    display: block;
+    font-size: .9rem;
+    color: var(--muted);
+    font-weight: 500;
+    letter-spacing: 0;
+}
+
+/* =========================================
+   SIKÇA SORULAN SORULAR
+========================================= */
+
+.faq {
+    max-width: 850px;
+}
+
+.faq details {
+    border-bottom: 1px solid var(--line);
+    padding: 18px 0;
+}
+
+.faq summary {
+    font-weight: 750;
+    cursor: pointer;
+    min-height: 44px;
+    display: flex;
+    align-items: center;
+}
+
+.faq details p {
+    color: var(--muted);
+    margin: 12px 0 0;
+}
+
+/* =========================================
+   SON ÇAĞRI ALANI
+========================================= */
+
+.closing {
+    background: #123f2e;
+    color: white;
+    padding: 62px 0;
+}
+
+.closing h2 {
+    font-size: clamp(1.9rem, 3vw, 2.8rem);
+    line-height: 1.15;
+    margin: 0 0 12px;
+}
+
+.closing p {
+    color: #d6e8de;
+    max-width: 680px;
+}
+
+.closing .btn.secondary {
+    border-color: #fff;
+}
+
+/* =========================================
+   FOOTER
+========================================= */
+
+.footer {
+    padding: 30px 0;
+    border-top: 1px solid var(--line);
+    font-size: .9rem;
+    color: var(--muted);
+}
+
+.foot {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.footlinks {
+    display: flex;
+    gap: 18px;
+    flex-wrap: wrap;
+}
+
+.footlinks a {
+    color: var(--muted);
+    min-height: 40px;
+    display: inline-flex;
+    align-items: center;
+}
+
+.notice {
+    font-size: .86rem;
+    color: var(--muted);
+    max-width: 850px;
+    margin-top: 24px;
+}
+
+.badge {
+    display: inline-block;
+    background: #edf5f0;
+    color: var(--green);
+    padding: 5px 9px;
+    border-radius: 7px;
+    font-size: .8rem;
+    font-weight: 750;
+}
+
+/* =========================================
+   TABLET VE iPAD YATAY
+   821px - 1100px
+========================================= */
+
+@media (min-width: 821px) and (max-width: 1100px) {
+
+    .wrap {
+        width: calc(100% - 56px);
+    }
+
+    .nav {
+        gap: 16px;
+    }
+
+    .navlinks {
+        gap: 12px;
+    }
+
+    .navlinks a {
+        font-size: .88rem;
+    }
+
+    .hero-grid {
+        grid-template-columns: 1.05fr .95fr;
+        gap: 32px;
+    }
+
+    .hero {
+        padding: 68px 0 60px;
+    }
+
+    .mock {
+        padding: 20px;
+    }
+
+    .split {
+        gap: 30px;
+    }
+
+    .cards {
+        gap: 15px;
+    }
+
+    .card {
+        padding: 20px;
+    }
+
+    .pricebox {
+        max-width: 90%;
+    }
+}
+
+/* =========================================
+   iPAD DİKEY VE TABLET
+   561px - 820px
+========================================= */
+
+@media (min-width: 561px) and (max-width: 820px) {
+
+    .wrap {
+        width: calc(100% - 48px);
+    }
+
+    .nav {
+        min-height: auto;
+        padding: 16px 0;
+        align-items: flex-start;
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+
+    .brand {
+        font-size: 1.08rem;
+    }
+
+    .navlinks {
+        width: 100%;
+        gap: 8px 18px;
+        justify-content: flex-start;
+    }
+
+    .navlinks a {
+        font-size: .9rem;
+    }
+
+    .hero {
+        padding: 58px 0;
+    }
+
+    .hero-grid {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 34px;
+    }
+
+    h1 {
+        font-size: clamp(2.8rem, 6vw, 3.8rem);
+        max-width: 700px;
+    }
+
+    .lead {
+        font-size: 1.12rem;
+        max-width: 680px;
+    }
+
+    .mock {
+        width: 100%;
+        max-width: 620px;
+        margin: 0 auto;
+        transform: none;
+        padding: 26px;
+    }
+
+    .split {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 30px;
+    }
+
+    .cards {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 16px;
+    }
+
+    .card {
+        padding: 22px;
+    }
+
+    .pricebox {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 20px;
+        padding: 28px;
+    }
+
+    .pricebox .btn {
+        justify-self: start;
+    }
+
+    .section {
+        padding: 64px 0;
+    }
+
+    .closing {
+        padding: 56px 0;
+    }
+
+    .foot {
+        align-items: flex-start;
+    }
+}
+
+/* =========================================
+   iPHONE VE KÜÇÜK EKRANLAR
+   560px VE ALTI
+========================================= */
+
+@media (max-width: 560px) {
+
+    .wrap {
+        width: calc(100% - 32px);
+    }
+
+    .nav {
+        display: block;
+        padding: 14px 0;
+    }
+
+    .brand {
+        font-size: 1.05rem;
+        gap: 10px;
+    }
+
+    .brand img {
+        width: 38px;
+        height: 38px;
+    }
+
+    .navlinks {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 4px 12px;
+        margin-top: 12px;
+        align-items: center;
+    }
+
+    .navlinks a {
+        font-size: .88rem;
+        min-height: 42px;
+    }
+
+    .lang {
+        min-height: 42px;
+        font-size: .88rem;
+        padding: 7px 9px;
+    }
+
+    .hero {
+        padding: 44px 0 42px;
+    }
+
+    .hero-grid {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 28px;
+    }
+
+    .eyebrow {
+        font-size: .7rem;
+    }
+
+    h1 {
+        font-size: clamp(2.15rem, 10vw, 3rem);
+        line-height: 1.08;
+        margin: 15px 0 18px;
+    }
+
+    .lead {
+        font-size: 1.02rem;
+        line-height: 1.6;
+        margin-bottom: 22px;
+    }
+
+    .actions {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr);
+        gap: 10px;
+    }
+
+    .actions .btn {
+        width: 100%;
+        min-height: 50px;
+    }
+
+    .btn {
+        padding: 13px 16px;
+        font-size: .95rem;
+    }
+
+    .micro {
+        font-size: .82rem;
+    }
+
+    .mock {
+        padding: 18px;
+        border-radius: 18px;
+        transform: none;
+        width: 100%;
+    }
+
+    .mock-head {
+        gap: 10px;
+        align-items: flex-start;
+        font-size: .9rem;
+    }
+
+    .status {
+        font-size: .68rem;
+        padding: 4px 7px;
+    }
+
+    .metric {
+        gap: 8px;
+        padding: 13px 0;
+        font-size: .92rem;
+    }
+
+    .metric small {
+        font-size: .78rem;
+    }
+
+    .section {
+        padding: 50px 0;
+    }
+
+    .section h2 {
+        font-size: clamp(1.7rem, 7vw, 2.2rem);
+    }
+
+    .intro {
+        font-size: 1rem;
+        margin-bottom: 26px;
+    }
+
+    .cards {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 13px;
+    }
+
+    .card {
+        padding: 20px;
+        border-radius: 14px;
+    }
+
+    .card h3 {
+        font-size: 1.04rem;
+    }
+
+    .card p {
+        font-size: .94rem;
+    }
+
+    .split {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 26px;
+    }
+
+    .checklist li {
+        padding-top: 8px;
+        padding-bottom: 8px;
+    }
+
+    .country {
+        margin: 17px 0;
+    }
+
+    .pricebox {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 18px;
+        padding: 22px;
+        border-radius: 16px;
+    }
+
+    .price {
+        font-size: 1.65rem;
+    }
+
+    .pricebox .btn {
+        width: 100%;
+    }
+
+    .faq details {
+        padding: 15px 0;
+    }
+
+    .faq summary {
+        font-size: .96rem;
+    }
+
+    .closing {
+        padding: 46px 0;
+    }
+
+    .closing h2 {
+        font-size: 1.9rem;
+    }
+
+    .closing p {
+        font-size: .96rem;
+    }
+
+    .closing .btn {
+        width: 100%;
+    }
+
+    .footer {
+        padding: 24px 0;
+        font-size: .85rem;
+    }
+
+    .foot {
+        display: block;
+    }
+
+    .footlinks {
+        margin-top: 12px;
+        gap: 6px 14px;
+    }
+
+    .notice {
+        font-size: .82rem;
+    }
+}
+
+/* =========================================
+   ÇOK KÜÇÜK EKRANLAR
+   360px VE ALTI
+========================================= */
+
+@media (max-width: 360px) {
+
+    .wrap {
+        width: calc(100% - 26px);
+    }
+
+    .brand {
+        font-size: .98rem;
+    }
+
+    .navlinks {
+        gap: 2px 9px;
+    }
+
+    .navlinks a {
+        font-size: .82rem;
+    }
+
+    h1 {
+        font-size: 2.05rem;
+    }
+
+    .mock {
+        padding: 15px;
+    }
+
+    .card {
+        padding: 17px;
+    }
+
+    .pricebox {
+        padding: 18px;
+    }
+}
+
+/* =========================================
+   ERİŞİLEBİLİRLİK
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    html {
+        scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+        animation-duration: .01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: .01ms !important;
+        scroll-behavior: auto !important;
+    }
+}
+
+/* =========================================
+   YATAY TELEFON EKRANI
+========================================= */
+
+@media (max-height: 500px) and (orientation: landscape) {
+
+    .hero {
+        padding-top: 36px;
+        padding-bottom: 36px;
+    }
+
+    .hero-grid {
+        gap: 24px;
+    }
+
+    .section {
+        padding-top: 42px;
+        padding-bottom: 42px;
+    }
+}
