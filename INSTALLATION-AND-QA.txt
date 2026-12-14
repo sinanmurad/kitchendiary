@@ -1,38 +1,37 @@
-KITCHEN DIARY SEO PACKAGE — UPDATED INSTALLATION AND QA
+KITCHEN DIARY — FINAL INSTALLATION AND QA
 
-Repository: sinanmurad/kitchendiary
-Website: https://sinanmurad.github.io/kitchendiary/
+UPLOAD
+Upload the contents of kitchendiary-main/ to the repository root (sinanmurad/kitchendiary). Preserve all folders. Do not upload the outer folder as a nested directory. Replace existing files and commit to the GitHub Pages publishing branch.
 
-CHANGES INCLUDED IN THIS PACKAGE
-- Added dedicated UK, Australia and New Zealand landing pages.
-- Updated homepage hreflang mappings: en-GB -> /uk/, en-AU -> /australia/, en-NZ -> /new-zealand/, x-default -> homepage.
-- Added reciprocal hreflang references across the English regional pages and Spanish, Portuguese and Turkish language pages.
-- Added visible, crawlable homepage links to all three country pages.
-- Rebuilt sitemap.xml with reciprocal hreflang annotations for all seven language/regional landing pages.
-- Preserved existing app functionality, pricing, country presets, App Store metadata, legal/support pages and existing language content.
+LIVE URL CHECKLIST
+https://sinanmurad.github.io/kitchendiary/
+https://sinanmurad.github.io/kitchendiary/uk/
+https://sinanmurad.github.io/kitchendiary/australia/
+https://sinanmurad.github.io/kitchendiary/new-zealand/
+https://sinanmurad.github.io/kitchendiary/es/
+https://sinanmurad.github.io/kitchendiary/pt/
+https://sinanmurad.github.io/kitchendiary/tr/
+https://sinanmurad.github.io/kitchendiary/support.html
+https://sinanmurad.github.io/kitchendiary/privacy.html
+https://sinanmurad.github.io/kitchendiary/sitemap.xml
+https://sinanmurad.github.io/kitchendiary/robots.txt
 
-DEPLOY
-1. Extract this ZIP.
-2. Upload/replace the contents of kitchendiary-main/ at the ROOT of the existing GitHub Pages repository. Preserve the folder structure.
-3. Commit to the branch configured for GitHub Pages.
-4. Wait for GitHub Pages deployment to complete.
-5. Check HTTP 200 for:
-   https://sinanmurad.github.io/kitchendiary/
-   https://sinanmurad.github.io/kitchendiary/uk/
-   https://sinanmurad.github.io/kitchendiary/australia/
-   https://sinanmurad.github.io/kitchendiary/new-zealand/
-   https://sinanmurad.github.io/kitchendiary/es/
-   https://sinanmurad.github.io/kitchendiary/pt/
-   https://sinanmurad.github.io/kitchendiary/tr/
-   https://sinanmurad.github.io/kitchendiary/sitemap.xml
-6. In Google Search Console, resubmit the sitemap and inspect/request indexing for the homepage and three country pages.
+SOURCE PACKAGE QA
+- Seven landing pages: canonical URL and locale checked.
+- Seven landing pages: identical reciprocal hreflang cluster checked.
+- Sitemap: XML parse, nine URL entries and hreflang reciprocity checked.
+- JSON-LD: syntax checked on all seven landing pages.
+- Local relative links: checked against package files.
+- Duplicate root-level index (1).html … index (6).html backup copies removed from this clean package.
+- Google verification HTML retained.
+- allergens.html remains noindex and excluded from sitemap.
 
-POST-DEPLOYMENT CHECKS STILL REQUIRED
-- Live HTTP status, canonical output and rendered hreflang must be checked after publication.
-- Confirm each country page is accessible and the shared App Store URL resolves in the intended storefronts.
-- Google decides whether and when pages are indexed; sitemap submission is not an indexing guarantee.
+AFTER DEPLOYMENT
+1. Open all live URLs above; each should return HTTP 200.
+2. View page source on the seven landing pages and confirm canonical/hreflang tags.
+3. Open sitemap.xml and robots.txt.
+4. In Google Search Console, resubmit the sitemap and request indexing for the homepage and six landing pages.
+5. Check App Store links from UK, Australia and New Zealand storefronts.
 
-CONTENT SAFETY
-- Kitchen Diary is described as an independent application, not endorsed by FSA, FSANZ, MPI or any government authority.
-- The app is not represented as replacing a legally required food safety management system or Food Control Plan.
-- No app features, prices, country settings or App Store Connect metadata were changed.
+IMPORTANT
+A local ZIP check cannot verify that GitHub Pages published successfully, that Google indexed a URL, or that a page will rank. No ranking or indexing guarantee is made.
