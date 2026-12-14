@@ -11,7 +11,8 @@ Contents
 - privacy.html and support.html: existing app pages retained
 - allergens.html and allergens.js: existing customer allergen page retained; it is intentionally excluded from sitemap and remains noindex
 - google367c9fc509432eb3.html: Google Search Console verification file retained
-- favicon.svg and og-image.svg: site identity/social preview assets
+- favicon.ico, favicon-16.png, favicon-32.png, favicon.png and apple-touch-icon.png: generated from the supplied Kitchen Diary app icon
+- og-image.svg: social preview asset
 
 DEPLOY
 1. Download/extract this ZIP.
@@ -34,3 +35,8 @@ IMPORTANT CONTENT NOTES
 - privacy.html and support.html were retained from the supplied ZIP rather than rewritten or translated, to avoid silently changing operational or legal statements. They remain in English.
 - The customer allergen page is noindex and intentionally not in the sitemap because it is token-based customer content, not a public marketing page.
 - No analytics, tracking scripts, advertising scripts, external font dependencies, or AI widgets were added.
+
+
+LOGO / FAVICON UPDATE
+- The previous placeholder favicon.svg has been removed.
+- The supplied Kitchen Diary app icon is now used in the site header and as the browser favicon / Apple touch icon.
