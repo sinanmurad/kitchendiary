@@ -1,19 +1,79 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
-        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://sinanmurad.github.io/kitchendiary/</loc>
-    <xhtml:link rel="alternate" hreflang="en-GB" href="https://sinanmurad.github.io/kitchendiary/uk/"/>
-    <xhtml:link rel="alternate" hreflang="en-AU" href="https://sinanmurad.github.io/kitchendiary/australia/"/>
-    <xhtml:link rel="alternate" hreflang="en-NZ" href="https://sinanmurad.github.io/kitchendiary/new-zealand/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://sinanmurad.github.io/kitchendiary/"/>
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://sinanmurad.github.io/kitchendiary/uk/" />
+    <xhtml:link rel="alternate" hreflang="en-AU" href="https://sinanmurad.github.io/kitchendiary/australia/" />
+    <xhtml:link rel="alternate" hreflang="en-NZ" href="https://sinanmurad.github.io/kitchendiary/new-zealand/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://sinanmurad.github.io/kitchendiary/es/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://sinanmurad.github.io/kitchendiary/pt/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://sinanmurad.github.io/kitchendiary/tr/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sinanmurad.github.io/kitchendiary/" />
   </url>
-  <url><loc>https://sinanmurad.github.io/kitchendiary/uk/</loc></url>
-  <url><loc>https://sinanmurad.github.io/kitchendiary/australia/</loc></url>
-  <url><loc>https://sinanmurad.github.io/kitchendiary/new-zealand/</loc></url>
-  <url><loc>https://sinanmurad.github.io/kitchendiary/es/</loc></url>
-  <url><loc>https://sinanmurad.github.io/kitchendiary/pt/</loc></url>
-  <url><loc>https://sinanmurad.github.io/kitchendiary/tr/</loc></url>
-  <url><loc>https://sinanmurad.github.io/kitchendiary/support.html</loc></url>
-  <url><loc>https://sinanmurad.github.io/kitchendiary/privacy.html</loc></url>
+  <url>
+    <loc>https://sinanmurad.github.io/kitchendiary/uk/</loc>
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://sinanmurad.github.io/kitchendiary/uk/" />
+    <xhtml:link rel="alternate" hreflang="en-AU" href="https://sinanmurad.github.io/kitchendiary/australia/" />
+    <xhtml:link rel="alternate" hreflang="en-NZ" href="https://sinanmurad.github.io/kitchendiary/new-zealand/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://sinanmurad.github.io/kitchendiary/es/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://sinanmurad.github.io/kitchendiary/pt/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://sinanmurad.github.io/kitchendiary/tr/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sinanmurad.github.io/kitchendiary/" />
+  </url>
+  <url>
+    <loc>https://sinanmurad.github.io/kitchendiary/australia/</loc>
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://sinanmurad.github.io/kitchendiary/uk/" />
+    <xhtml:link rel="alternate" hreflang="en-AU" href="https://sinanmurad.github.io/kitchendiary/australia/" />
+    <xhtml:link rel="alternate" hreflang="en-NZ" href="https://sinanmurad.github.io/kitchendiary/new-zealand/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://sinanmurad.github.io/kitchendiary/es/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://sinanmurad.github.io/kitchendiary/pt/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://sinanmurad.github.io/kitchendiary/tr/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sinanmurad.github.io/kitchendiary/" />
+  </url>
+  <url>
+    <loc>https://sinanmurad.github.io/kitchendiary/new-zealand/</loc>
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://sinanmurad.github.io/kitchendiary/uk/" />
+    <xhtml:link rel="alternate" hreflang="en-AU" href="https://sinanmurad.github.io/kitchendiary/australia/" />
+    <xhtml:link rel="alternate" hreflang="en-NZ" href="https://sinanmurad.github.io/kitchendiary/new-zealand/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://sinanmurad.github.io/kitchendiary/es/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://sinanmurad.github.io/kitchendiary/pt/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://sinanmurad.github.io/kitchendiary/tr/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sinanmurad.github.io/kitchendiary/" />
+  </url>
+  <url>
+    <loc>https://sinanmurad.github.io/kitchendiary/es/</loc>
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://sinanmurad.github.io/kitchendiary/uk/" />
+    <xhtml:link rel="alternate" hreflang="en-AU" href="https://sinanmurad.github.io/kitchendiary/australia/" />
+    <xhtml:link rel="alternate" hreflang="en-NZ" href="https://sinanmurad.github.io/kitchendiary/new-zealand/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://sinanmurad.github.io/kitchendiary/es/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://sinanmurad.github.io/kitchendiary/pt/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://sinanmurad.github.io/kitchendiary/tr/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sinanmurad.github.io/kitchendiary/" />
+  </url>
+  <url>
+    <loc>https://sinanmurad.github.io/kitchendiary/pt/</loc>
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://sinanmurad.github.io/kitchendiary/uk/" />
+    <xhtml:link rel="alternate" hreflang="en-AU" href="https://sinanmurad.github.io/kitchendiary/australia/" />
+    <xhtml:link rel="alternate" hreflang="en-NZ" href="https://sinanmurad.github.io/kitchendiary/new-zealand/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://sinanmurad.github.io/kitchendiary/es/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://sinanmurad.github.io/kitchendiary/pt/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://sinanmurad.github.io/kitchendiary/tr/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sinanmurad.github.io/kitchendiary/" />
+  </url>
+  <url>
+    <loc>https://sinanmurad.github.io/kitchendiary/tr/</loc>
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://sinanmurad.github.io/kitchendiary/uk/" />
+    <xhtml:link rel="alternate" hreflang="en-AU" href="https://sinanmurad.github.io/kitchendiary/australia/" />
+    <xhtml:link rel="alternate" hreflang="en-NZ" href="https://sinanmurad.github.io/kitchendiary/new-zealand/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://sinanmurad.github.io/kitchendiary/es/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://sinanmurad.github.io/kitchendiary/pt/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://sinanmurad.github.io/kitchendiary/tr/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sinanmurad.github.io/kitchendiary/" />
+  </url>
+  <url>
+    <loc>https://sinanmurad.github.io/kitchendiary/support.html</loc>
+  </url>
+  <url>
+    <loc>https://sinanmurad.github.io/kitchendiary/privacy.html</loc>
+  </url>
 </urlset>

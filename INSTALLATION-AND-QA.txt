@@ -1,26 +1,38 @@
-KITCHEN DIARY SEO PACKAGE — INSTALLATION NOTES
+KITCHEN DIARY SEO PACKAGE — UPDATED INSTALLATION AND QA
 
-Files:
-- uk/index.html
-- australia/index.html
-- new-zealand/index.html
-- sitemap.xml
+Repository: sinanmurad/kitchendiary
+Website: https://sinanmurad.github.io/kitchendiary/
 
-Upload these folders/files to the root of the existing GitHub Pages repository:
-sinanmurad/kitchendiary
+CHANGES INCLUDED IN THIS PACKAGE
+- Added dedicated UK, Australia and New Zealand landing pages.
+- Updated homepage hreflang mappings: en-GB -> /uk/, en-AU -> /australia/, en-NZ -> /new-zealand/, x-default -> homepage.
+- Added reciprocal hreflang references across the English regional pages and Spanish, Portuguese and Turkish language pages.
+- Added visible, crawlable homepage links to all three country pages.
+- Rebuilt sitemap.xml with reciprocal hreflang annotations for all seven language/regional landing pages.
+- Preserved existing app functionality, pricing, country presets, App Store metadata, legal/support pages and existing language content.
 
-IMPORTANT FOLLOW-UP TASKS (not applied automatically):
-1. Add the reciprocal hreflang links for en-GB, en-AU, en-NZ and x-default to the <head> of the root English page and the three new country pages. The new country pages already contain these links.
-2. Add visible links from the main homepage to /uk/, /australia/ and /new-zealand/ (for example in the existing Countries section).
-3. Add reciprocal hreflang links on /es/, /pt/ and /tr/ only if those pages are intended to target those same English regional pages as alternates. Do not claim translated versions are regional English pages.
-4. Submit the updated sitemap URL in Google Search Console after deployment.
-5. Verify each page returns HTTP 200, has the expected canonical URL, and is indexed/crawlable.
-6. Re-check the live Apple App Store URL and storefront routing on each market after deployment.
+DEPLOY
+1. Extract this ZIP.
+2. Upload/replace the contents of kitchendiary-main/ at the ROOT of the existing GitHub Pages repository. Preserve the folder structure.
+3. Commit to the branch configured for GitHub Pages.
+4. Wait for GitHub Pages deployment to complete.
+5. Check HTTP 200 for:
+   https://sinanmurad.github.io/kitchendiary/
+   https://sinanmurad.github.io/kitchendiary/uk/
+   https://sinanmurad.github.io/kitchendiary/australia/
+   https://sinanmurad.github.io/kitchendiary/new-zealand/
+   https://sinanmurad.github.io/kitchendiary/es/
+   https://sinanmurad.github.io/kitchendiary/pt/
+   https://sinanmurad.github.io/kitchendiary/tr/
+   https://sinanmurad.github.io/kitchendiary/sitemap.xml
+6. In Google Search Console, resubmit the sitemap and inspect/request indexing for the homepage and three country pages.
 
-No changes are made to the app, app features, app pricing, country configuration, or App Store metadata.
+POST-DEPLOYMENT CHECKS STILL REQUIRED
+- Live HTTP status, canonical output and rendered hreflang must be checked after publication.
+- Confirm each country page is accessible and the shared App Store URL resolves in the intended storefronts.
+- Google decides whether and when pages are indexed; sitemap submission is not an indexing guarantee.
 
-Content accuracy notes:
-- UK wording distinguishes an independent digital record-keeping app from official FSA endorsement.
-- Australia page distinguishes the two-stage cooling process from the separate 2-hour/4-hour time-control guide.
-- New Zealand page does not claim that the app replaces an MPI Food Control Plan.
-- The App Store link is the app's shared product URL. Confirm storefront routing in UK, Australia and New Zealand after deployment.
+CONTENT SAFETY
+- Kitchen Diary is described as an independent application, not endorsed by FSA, FSANZ, MPI or any government authority.
+- The app is not represented as replacing a legally required food safety management system or Food Control Plan.
+- No app features, prices, country settings or App Store Connect metadata were changed.

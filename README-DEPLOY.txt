@@ -24,8 +24,11 @@ DEPLOY
    https://sinanmurad.github.io/kitchendiary/es/
    https://sinanmurad.github.io/kitchendiary/pt/
    https://sinanmurad.github.io/kitchendiary/tr/
+   https://sinanmurad.github.io/kitchendiary/uk/
+   https://sinanmurad.github.io/kitchendiary/australia/
+   https://sinanmurad.github.io/kitchendiary/new-zealand/
    https://sinanmurad.github.io/kitchendiary/sitemap.xml
-6. In Google Search Console, resubmit sitemap.xml. Then use URL Inspection to request indexing for the three new language pages.
+6. In Google Search Console, resubmit sitemap.xml. Then use URL Inspection to request indexing for the three new country pages and the updated homepage.
 
 IMPORTANT CONTENT NOTES
 - The site describes only the features supplied by the developer.
