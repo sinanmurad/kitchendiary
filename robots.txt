@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Disallow: /allergens.html
+Sitemap: https://sinanmurad.github.io/kitchendiary/sitemap.xml
