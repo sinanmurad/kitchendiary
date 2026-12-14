@@ -1,0 +1,26 @@
+KITCHEN DIARY SEO PACKAGE — INSTALLATION NOTES
+
+Files:
+- uk/index.html
+- australia/index.html
+- new-zealand/index.html
+- sitemap.xml
+
+Upload these folders/files to the root of the existing GitHub Pages repository:
+sinanmurad/kitchendiary
+
+IMPORTANT FOLLOW-UP TASKS (not applied automatically):
+1. Add the reciprocal hreflang links for en-GB, en-AU, en-NZ and x-default to the <head> of the root English page and the three new country pages. The new country pages already contain these links.
+2. Add visible links from the main homepage to /uk/, /australia/ and /new-zealand/ (for example in the existing Countries section).
+3. Add reciprocal hreflang links on /es/, /pt/ and /tr/ only if those pages are intended to target those same English regional pages as alternates. Do not claim translated versions are regional English pages.
+4. Submit the updated sitemap URL in Google Search Console after deployment.
+5. Verify each page returns HTTP 200, has the expected canonical URL, and is indexed/crawlable.
+6. Re-check the live Apple App Store URL and storefront routing on each market after deployment.
+
+No changes are made to the app, app features, app pricing, country configuration, or App Store metadata.
+
+Content accuracy notes:
+- UK wording distinguishes an independent digital record-keeping app from official FSA endorsement.
+- Australia page distinguishes the two-stage cooling process from the separate 2-hour/4-hour time-control guide.
+- New Zealand page does not claim that the app replaces an MPI Food Control Plan.
+- The App Store link is the app's shared product URL. Confirm storefront routing in UK, Australia and New Zealand after deployment.
