@@ -1,0 +1,11 @@
+DEPLOYMENT STEPS
+
+1. Upload uk/digital-sfbb-diary/index.html to the repository at exactly that path.
+2. In uk/index.html, inside the #local-guidance section, add:
+   <p><a class="text-link" href="digital-sfbb-diary/">Read our practical guide to digital SFBB records →</a></p>
+3. Add this entry inside sitemap.xml's <urlset>:
+   <url><loc>https://sinanmurad.github.io/kitchendiary/uk/digital-sfbb-diary/</loc></url>
+4. After GitHub Pages publishes the commit, check the article URL in a browser.
+5. Submit the new article URL in Google Search Console URL Inspection and request indexing.
+
+STATUS: The GitHub connector rejected the repository write with HTTP 403 (Resource not accessible by integration). The article file is ready, but the live repository has not been changed or published.
